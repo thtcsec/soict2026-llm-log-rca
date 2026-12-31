@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://soict.org"><img src="https://img.shields.io/badge/SOICT-2026-0066CC.svg" alt="SOICT 2026" /></a>
+  <a href="#citation"><img src="https://img.shields.io/badge/status-Accepted-18794E.svg" alt="Accepted" /></a>
   <a href="https://github.com/thtcsec/soict2026-llm-log-rca/tree/soict2026-camera-ready"><img src="https://img.shields.io/badge/artifact-camera--ready-2ea44f.svg" alt="Camera-ready artifact tag" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code%20license-MIT-blue.svg" alt="MIT license" /></a>
   <a href="ARTIFACT.md"><img src="https://img.shields.io/badge/reproducibility-tables-informational.svg" alt="Tracked metric tables" /></a>
@@ -66,17 +67,32 @@ Proxy labels are export heuristics. Protocol B's three decontamination factors a
 
 ## Citation
 
+> Hoang Tu Trinh, Thanh Tien Cao, and Ha Manh Tran. “Campus Log Anomaly Detection under Proxy Labels: Validity Limits of Archive Splits and Masked TCN-Transformers.” *Proceedings of the 15th International Symposium on Information and Communication Technology (SOICT 2026)*. Springer CCIS, forthcoming.
+
+<details>
+<summary><strong>BibTeX</strong></summary>
+
 ```bibtex
 @inproceedings{trinh2026proxylabels,
-  author    = {Hoang Tu Trinh and Thanh Tien Cao and Ha Manh Tran},
-  title     = {Campus Log Anomaly Detection under Proxy Labels: Validity Limits of Archive Splits and Masked TCN--Transformers},
-  booktitle = {Proc. 15th Int. Symp. Information and Communication Technology (SOICT)},
+  author    = {Trinh, Hoang Tu and Cao, Thanh Tien and Tran, Ha Manh},
+  title     = {{Campus Log Anomaly Detection under Proxy Labels: Validity Limits of Archive Splits and Masked TCN-Transformers}},
+  booktitle = {{Proceedings of the 15th International Symposium on Information and Communication Technology (SOICT 2026)}},
+  series    = {Communications in Computer and Information Science},
+  publisher = {Springer},
   year      = {2026},
-  note      = {Accepted manuscript. Artifact: https://github.com/thtcsec/soict2026-llm-log-rca/tree/soict2026-camera-ready}
+  note      = {Accepted at SOICT 2026},
+  url       = {https://github.com/thtcsec/soict2026-llm-log-rca/tree/soict2026-camera-ready}
 }
 ```
 
-Machine-readable citation: [`CITATION.cff`](CITATION.cff). Evaluation protocol: [`ARTIFACT.md`](ARTIFACT.md).
+</details>
+
+[CITATION.cff](CITATION.cff) &middot; [Research artifact](https://github.com/thtcsec/soict2026-llm-log-rca/tree/soict2026-camera-ready) &middot; [Evaluation guide](ARTIFACT.md)
+
+## Related Publications
+
+- **IEEE RIVF 2026** &middot; [Same Flows, Opposite Verdicts](https://github.com/thtcsec/rivf2026-cross-dataset-ids)
+- **CSoNet 2026** &middot; [Network-Aware Event Sequence Modeling for User-Behavior and System Log Anomaly Detection](https://github.com/thtcsec/csonet2026-log-anomaly)
 
 ## License
 

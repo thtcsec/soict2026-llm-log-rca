@@ -38,4 +38,7 @@ preferred-citation:
     date-end: "2026-12-05"
   year: 2026
   status: in-press
-  url: "https://github.com/thtcsec/soict2026-llm-log-rca"
+  publisher:
+    name: "Springer"
+  url: "https://github.com/thtcsec/soict2026-llm-log-rca/tree/soict2026-camera-ready"
+  repository-artifact: "https://github.com/thtcsec/soict2026-llm-log-rca/tree/soict2026-camera-ready"
